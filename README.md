@@ -98,8 +98,8 @@ The interactive dashboard presents:
 
 Two detailed reports are included:
 
-1. Amazon E-Commerce – Detailed Technical Project Report
-2. Amazon E-Commerce – Business Insights Report
+1. Amazon E-Commerce – Amazon_Ecommerce_Detailed_Technical_Project_Report_FINAL
+2. Amazon E-Commerce – Amazon_Ecommerce_Business_Insights_Report_FINAL (3)
 
 ## Data Privacy
 
