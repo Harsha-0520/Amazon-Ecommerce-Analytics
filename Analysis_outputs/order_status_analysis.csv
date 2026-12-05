@@ -1,0 +1,13 @@
+Delivered	74628	68372677.10
+Shipped	15192	14083628.99
+Pending	4103	3737556.98
+Returned	3049	2780662.46
+Cancelled	3028	2851122.39
+
+SELECT
+    OrderStatus,
+    COUNT(DISTINCT OrderID) AS Total_Orders,
+    ROUND(SUM(TotalAmount), 2) AS Total_Revenue
+FROM amazon_sales
+GROUP BY OrderStatus
+ORDER BY Total_Orders DESC;

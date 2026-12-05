@@ -1,0 +1,13 @@
+SELECT
+    Country,
+    COUNT(DISTINCT OrderID) AS Total_Orders,
+    ROUND(SUM(TotalAmount), 2) AS Total_Revenue
+FROM amazon_sales
+GROUP BY Country
+ORDER BY Total_Revenue DESC;
+
+United States	70058	64310048.50
+India	15051	13875839.12
+Canada	5818	5323757.00
+United Kingdom	4943	4526896.86
+Australia	4130	3789106.44

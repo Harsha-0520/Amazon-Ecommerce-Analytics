@@ -1,0 +1,20 @@
+SELECT
+    ProductName,
+    COUNT(DISTINCT OrderID) AS Total_Orders,
+    SUM(Quantity) AS Total_Quantity,
+    ROUND(SUM(TotalAmount), 2) AS Total_Revenue
+FROM amazon_sales
+GROUP BY ProductName
+ORDER BY Total_Revenue DESC
+LIMIT 10;
+
+Memory Card 128GB	2039	6240	1935138.40
+LED Desk Lamp	2098	6344	1921948.41
+Mechanical Keyboard	2034	6161	1906963.54
+Electric Kettle	2054	6165	1905751.79
+Smartwatch	1989	5983	1901275.59
+Dress Shirt	2007	5960	1896765.36
+Water Bottle	2088	6275	1895467.95
+Gaming Mouse	2010	6170	1895103.98
+Kids Toy Car	2004	6131	1891082.43
+Jeans	1969	6037	1882591.82

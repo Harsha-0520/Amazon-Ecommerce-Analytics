@@ -1,0 +1,13 @@
+
+# Keep original datasets private
+Dataset/
+
+# Keep customer-level information private
+Analysis_Outputs/top_customers.csv
+
+# Python temporary files
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment and secret files
+.env

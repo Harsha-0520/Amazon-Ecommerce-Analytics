@@ -1,0 +1,15 @@
+SELECT
+    PaymentMethod,
+    COUNT(DISTINCT OrderID) AS Total_Orders,
+    ROUND(SUM(TotalAmount), 2) AS Total_Revenue
+FROM amazon_sales
+GROUP BY PaymentMethod
+ORDER BY Total_Revenue DESC;
+
+
+Credit Card	35038	32122158.69
+Debit Card	20024	18538678.53
+UPI	15066	13896028.55
+Amazon Pay	15017	13697498.42
+Net Banking	9927	9055674.57
+Cash on Delivery	4928	4515609.16
